@@ -1,0 +1,17 @@
+.container-head {
+  display: flex;
+
+  width: 200px;
+}
+.container-body {
+  width: 400px;
+  height: 130px;
+  border: 2px solid black;
+}
+.container-head > h3 {
+  border: 2px solid black;
+  cursor: pointer;
+}
+.email-profie-container-error {
+  color: red;
+}

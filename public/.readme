@@ -1,0 +1,12 @@
+1-Firstly remember how we store componenst in the array of obects ,then howw we
+selected that ,and then how we have used that ,and also how passed the props in that
+
+2-using value={state} in input under profile componenst,make state stable
+as begore when we wtich compoenst data vanishes ,as this become
+controlled compoenst whole state is conytolled by its parent
+
+3-how object mutation and nested object mutation works in state
+see hwo we does in setting ,profile,,how we mutate the state even when 
+getting property name dynamically
+
+4-adding validation
